@@ -1,0 +1,56 @@
+CALCULADORA DE FATOR R
+Versão 1.0.0, tabelas de 24/12/2026
+
+COMO ABRIR
+1. Tire o arquivo "Calculadora Fator R.exe" de dentro do zip e guarde numa pasta sua.
+2. Dê dois cliques. Não instala nada e não usa internet.
+3. Se o Windows mostrar "O Windows protegeu o computador", toque em "Mais
+   informações" e em "Executar assim mesmo". Aparece porque o programa não tem
+   assinatura digital paga.
+
+COMO USAR
+1. Cadastre a empresa com o mês de abertura do CNPJ. Se já foi MEI, ponha também o
+   primeiro mês fora do MEI.
+2. Em Lançamentos, digite a receita e a folha de cada mês, ou cole do Excel.
+   A folha entra no mês em que foi paga. Mês sem movimento: lance zero.
+3. Em Resultado do mês, veja o Fator R, o anexo, o DAS por tributo, o ISS e a conta
+   passo a passo.
+4. Previsão mostra os próximos meses. Pró-labore compara o imposto total (DAS, INSS e
+   IR do sócio). Relatório imprime ou salva em PDF.
+
+CPP DO DAS
+A parte do INSS patronal paga dentro do DAS também conta como folha. O programa calcula
+essa parte pelo mês anterior. Para isso precisa dos 12 meses antes daquele. Se eles não
+estiverem lançados, aparece "falta": digite o valor que está no extrato do DAS.
+
+ONDE FICAM OS DADOS
+Só neste computador, em:
+%LOCALAPPDATA%\Calculadora Fator R
+O programa guarda cópias sozinho. Em "Cópias e arquivos" dá para baixar uma cópia, abrir
+em outro computador ou voltar a uma anterior. Quem usa a mesma conta do Windows consegue
+abrir esses dados.
+
+O QUE MUDA EM 2027
+- A soma pula o mês anterior: janeiro de 2027 soma dezembro de 2025 a novembro de 2026.
+  O que for pago em janeiro só pesa a partir de março.
+- Empresa nova: nos dois primeiros meses, 1ª faixa e Fator R de 0,28.
+- Entram CBS e IBS no lugar de PIS e Cofins dentro do DAS.
+Fonte: Resolução CGSN 190/2026 e Lei Complementar 214/2025.
+
+O QUE O CONTADOR DEVE CONFERIR ANTES DE USAR
+1. Um mês já declarado de uma empresa, comparando com o extrato do PGDAS-D.
+2. Os anexos de 2027 (tela "Tabelas e regras"). O Anexo V inteiro e a 2ª faixa do III
+   foram lidos no site do Planalto; o resto veio de cópia do Diário Oficial.
+3. Teto do INSS e tabela do IR de 2027: ainda são os de 2026. O teto novo costuma sair
+   em janeiro. Afetam só a aba Pró-labore.
+4. Se a atividade da empresa entra mesmo no Fator R.
+
+LIMITES
+- Só serviços sujeitos ao Fator R (Anexos III e V). Não faz Anexos I, II e IV.
+- Uma empresa por CNPJ inteiro: some as filiais.
+- Acima de R$ 3,6 milhões em 12 meses, o ISS sai do DAS e a conta é só um apoio.
+- Não transmite nada. A apuração oficial é a do PGDAS-D.
+- Testado num simulador de Windows, ainda não num Windows de verdade.
+
+Créditos e licenças: botão no fim da tela "Tabelas e regras".
+Código e versões novas: https://github.com/LucasValeQueiroz/calculadora-fator-r

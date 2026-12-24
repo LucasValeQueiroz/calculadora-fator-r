@@ -1,0 +1,102 @@
+{
+  "formato": "calculadora-fator-r/tabelas",
+  "versao": "2026-12-24",
+  "conferenciaLegenda": {
+    "oficial": "Lido no site do governo em 24/12/2026",
+    "reproducao": "Lido em cópia do Diário Oficial ou site especializado, não no site do governo",
+    "provisorio": "Ainda sem publicação oficial para o período: valor repetido, a trocar quando sair"
+  },
+  "limites": { "limiteAnual": 480000000, "sublimite": 360000000, "fatorRMinimo": 28 },
+  "janelas": [
+    { "de": "2018-01", "ate": "2026-12", "regra": "ate2026", "conferencia": "oficial",
+      "fonte": "Resolução CGSN 140/2018, arts. 21, 22 e 26, na redação válida até 31/12/2026",
+      "texto": "Soma os 12 meses anteriores ao mês apurado." },
+    { "de": "2027-01", "ate": null, "regra": "de2027", "conferencia": "oficial",
+      "fonte": "Resolução CGSN 190/2026, que mudou os arts. 21, 22 e 26 da Resolução CGSN 140/2018",
+      "texto": "Pula o mês anterior e soma os 12 meses antes dele. Janeiro de 2027 usa dezembro de 2025 a novembro de 2026." }
+  ],
+  "anexos": [
+    { "de": "2018-01", "ate": "2026-12", "conferencia": "reproducao",
+      "fonte": "Lei Complementar 123/2006, Anexos III e V, na redação da LC 155/2016 (parte no site do Planalto; o resto bate com recibos do PGDAS-D)",
+      "tributos": ["IRPJ", "CSLL", "Cofins", "PIS/Pasep", "CPP", "ISS"],
+      "III": {
+        "faixas": [
+          { "ate": 18000000,  "aliquota": "6.00",  "deduzir": 0,        "partilha": ["4.00","3.50","12.82","2.78","43.40","33.50"] },
+          { "ate": 36000000,  "aliquota": "11.20", "deduzir": 936000,   "partilha": ["4.00","3.50","14.05","3.05","43.40","32.00"] },
+          { "ate": 72000000,  "aliquota": "13.50", "deduzir": 1764000,  "partilha": ["4.00","3.50","13.64","2.96","43.40","32.50"] },
+          { "ate": 180000000, "aliquota": "16.00", "deduzir": 3564000,  "partilha": ["4.00","3.50","13.64","2.96","43.40","32.50"] },
+          { "ate": 360000000, "aliquota": "21.00", "deduzir": 12564000, "partilha": ["4.00","3.50","12.82","2.78","43.40","33.50"] },
+          { "ate": 480000000, "aliquota": "33.00", "deduzir": 64800000, "partilha": ["35.00","15.00","16.03","3.47","30.50","0.00"] }
+        ],
+        "sobraDoIss": ["6.02","5.26","19.28","4.18","65.26","0.00"]
+      },
+      "V": {
+        "faixas": [
+          { "ate": 18000000,  "aliquota": "15.50", "deduzir": 0,        "partilha": ["25.00","15.00","14.10","3.05","28.85","14.00"] },
+          { "ate": 36000000,  "aliquota": "18.00", "deduzir": 450000,   "partilha": ["23.00","15.00","14.10","3.05","27.85","17.00"] },
+          { "ate": 72000000,  "aliquota": "19.50", "deduzir": 990000,   "partilha": ["24.00","15.00","14.92","3.23","23.85","19.00"] },
+          { "ate": 180000000, "aliquota": "20.50", "deduzir": 1710000,  "partilha": ["21.00","15.00","15.74","3.41","23.85","21.00"] },
+          { "ate": 360000000, "aliquota": "23.00", "deduzir": 6210000,  "partilha": ["23.00","12.50","14.10","3.05","23.85","23.50"] },
+          { "ate": 480000000, "aliquota": "30.50", "deduzir": 54000000, "partilha": ["35.00","15.50","16.44","3.56","29.50","0.00"] }
+        ]
+      }
+    },
+    { "de": "2027-01", "ate": "2028-12", "conferencia": "reproducao",
+      "fonte": "Lei Complementar 214/2025 (Anexo V inteiro e 2ª faixa do III no site do Planalto; demais faixas em cópia do Diário Oficial)",
+      "tributos": ["IRPJ", "CSLL", "CBS", "CPP", "ISS", "IBS"],
+      "III": {
+        "faixas": [
+          { "ate": 18000000,  "aliquota": "6.00",  "deduzir": 0,        "partilha": ["4.00","3.50","15.43","43.40","33.50","0.17"] },
+          { "ate": 36000000,  "aliquota": "11.20", "deduzir": 936000,   "partilha": ["4.00","3.50","16.91","43.40","32.00","0.19"] },
+          { "ate": 72000000,  "aliquota": "13.50", "deduzir": 1764000,  "partilha": ["4.00","3.50","16.41","43.40","32.50","0.19"] },
+          { "ate": 180000000, "aliquota": "16.00", "deduzir": 3564000,  "partilha": ["4.00","3.50","16.41","43.40","32.50","0.19"] },
+          { "ate": 360000000, "aliquota": "21.00", "deduzir": 12564000, "partilha": ["4.00","3.50","15.43","43.40","33.50","0.17"] },
+          { "ate": 480000000, "aliquota": "32.90", "deduzir": 64800000, "partilha": ["35.09","15.04","19.29","30.58","0.00","0.00"] }
+        ],
+        "sobraDoIss": ["6.02","5.26","23.20","65.26","0.00","0.26"]
+      },
+      "V": {
+        "faixas": [
+          { "ate": 18000000,  "aliquota": "15.50", "deduzir": 0,        "partilha": ["25.00","15.00","16.96","28.85","14.00","0.19"] },
+          { "ate": 36000000,  "aliquota": "18.00", "deduzir": 450000,   "partilha": ["23.00","15.00","16.96","27.85","17.00","0.19"] },
+          { "ate": 72000000,  "aliquota": "19.50", "deduzir": 990000,   "partilha": ["24.00","15.00","17.95","23.85","19.00","0.20"] },
+          { "ate": 180000000, "aliquota": "20.50", "deduzir": 1710000,  "partilha": ["21.00","15.00","18.94","23.85","21.00","0.21"] },
+          { "ate": 360000000, "aliquota": "23.00", "deduzir": 6210000,  "partilha": ["23.00","12.50","16.96","23.85","23.50","0.19"] },
+          { "ate": 480000000, "aliquota": "30.40", "deduzir": 54000000, "partilha": ["35.10","15.54","19.78","29.58","0.00","0.00"] }
+        ],
+        "sobraDoIss": ["30.07","16.34","22.17","31.17","0.00","0.25"]
+      }
+    }
+  ],
+  "salarioMinimo": [
+    { "de": "2026-01", "ate": "2026-12", "valor": 162100, "conferencia": "reproducao", "fonte": "Decreto do salário mínimo de 2026" },
+    { "de": "2027-01", "ate": "2027-12", "valor": 174300, "conferencia": "reproducao", "fonte": "Decreto 13.219, de 23/12/2026" }
+  ],
+  "inss": [
+    { "de": "2026-01", "ate": "2026-12", "aliquota": "11.00", "teto": 847555, "conferencia": "reproducao", "fonte": "Portaria Interministerial MPS/MF 13/2026" },
+    { "de": "2027-01", "ate": "2027-12", "aliquota": "11.00", "teto": 847555, "conferencia": "provisorio", "fonte": "Teto de 2026 repetido: a portaria de 2027 costuma sair em janeiro" }
+  ],
+  "irrf": [
+    { "de": "2026-01", "ate": "2026-12", "conferencia": "oficial", "fonte": "Receita Federal, Tributação de 2026; redução da Lei 15.270/2025",
+      "faixas": [ { "ate": 242880, "aliquota": "0.00", "deduzir": 0 }, { "ate": 282665, "aliquota": "7.50", "deduzir": 18216 }, { "ate": 375105, "aliquota": "15.00", "deduzir": 39416 }, { "ate": 466468, "aliquota": "22.50", "deduzir": 67549 }, { "ate": null, "aliquota": "27.50", "deduzir": 90873 } ],
+      "dependente": 18959, "simplificado": 60720,
+      "reducao": { "isentoAte": 500000, "maxima": 31289, "ate": 735000, "fixo": 97862, "fator": "0.133145" } },
+    { "de": "2027-01", "ate": "2027-12", "conferencia": "provisorio", "fonte": "Tabela de 2026 repetida: não encontrei lei nova para 2027 até 24/12/2026",
+      "faixas": [ { "ate": 242880, "aliquota": "0.00", "deduzir": 0 }, { "ate": 282665, "aliquota": "7.50", "deduzir": 18216 }, { "ate": 375105, "aliquota": "15.00", "deduzir": 39416 }, { "ate": 466468, "aliquota": "22.50", "deduzir": 67549 }, { "ate": null, "aliquota": "27.50", "deduzir": 90873 } ],
+      "dependente": 18959, "simplificado": 60720,
+      "reducao": { "isentoAte": 500000, "maxima": 31289, "ate": 735000, "fixo": 97862, "fator": "0.133145" } }
+  ],
+  "regras": [
+    { "titulo": "Qual anexo usar", "conferencia": "oficial", "texto": "Fator R de 0,28 ou mais: Anexo III. Abaixo disso: Anexo V. O PGDAS-D usa duas casas, sem arredondar: 0,2799 conta como 0,27.", "fonte": "LC 123/2006, art. 18, §§ 5º-J e 5º-M; Manual do PGDAS-D, item 8.2.1" },
+    { "titulo": "O que entra na folha", "conferencia": "oficial", "texto": "Salários, autônomos, 13º e pró-labore pelo valor bruto, mais FGTS e a contribuição patronal (CPP) recolhidos, inclusive a CPP que vai dentro do DAS. Aluguel e lucro não entram. Só vale o que foi informado no eSocial.", "fonte": "Resolução CGSN 140/2018, art. 26, § 1º; Manual do PGDAS-D, item 8.2; Solução de Consulta Cosit 207/2026 (lida em resumo)" },
+    { "titulo": "Em que mês lançar a folha", "conferencia": "oficial", "texto": "No mês em que foi paga. A CPP do DAS entra no mês em que a guia é paga, normalmente o seguinte ao apurado.", "fonte": "Manual do PGDAS-D, item 8.2.1, quadro Importante" },
+    { "titulo": "Folha ou receita zerada", "conferencia": "oficial", "texto": "Folha zero: Fator R 0,01 (Anexo V). Folha maior que zero e receita zero: 0,28 (Anexo III).", "fonte": "Resolução CGSN 140/2018, art. 26, § 7º" },
+    { "titulo": "Quem saiu do MEI", "conferencia": "reproducao", "texto": "A receita e a folha do tempo de MEI entram na soma dos 12 meses. Sair do MEI não é início de atividade.", "fonte": "Solução de Consulta Cosit 191/2026" },
+    { "titulo": "Quem saiu do MEI em 2026", "conferencia": "oficial", "texto": "Precisa informar receita e folha no PGDAS-D, em Receitas Anteriores à Opção: dezembro de 2025 a novembro de 2026 até 20/12/2026, e dezembro de 2026 até 20/01/2027. Sem isso vale o que a Receita preencheu, e dá para corrigir depois.", "fonte": "Resolução CGSN 140/2018, arts. 144-D e 144-E" },
+    { "titulo": "Quem sair do MEI durante 2027", "conferencia": "oficial", "texto": "Enquanto não informar o histórico, usa a 1ª faixa e Fator R 0,28, com acerto depois. O programa já mostra a conta definitiva.", "fonte": "Resolução CGSN 199/2026, art. 144-H" },
+    { "titulo": "Empresa nova até 2026", "conferencia": "oficial", "texto": "No 1º mês usa a receita do próprio mês vezes 12. Do 2º ao 12º, a média dos meses anteriores vezes 12.", "fonte": "Resolução CGSN 140/2018, art. 22, § 2º; Manual do PGDAS-D, item 8.3" },
+    { "titulo": "Empresa nova a partir de 2027", "conferencia": "oficial", "texto": "Nos dois primeiros meses usa a 1ª faixa e Fator R 0,28. Do 3º ao 13º, a média dos meses antes do mês anterior, vezes 12.", "fonte": "Resolução CGSN 190/2026, arts. 22 e 26" },
+    { "titulo": "Teto do ISS", "conferencia": "oficial", "texto": "O ISS dentro do DAS não passa de 5% da receita. O que passar vai para os outros tributos.", "fonte": "Resolução CGSN 140/2018, art. 21, III" },
+    { "titulo": "Assinatura de software", "conferencia": "reproducao", "texto": "Licença de uso e assinatura de programa pela internet, por quem é dono do programa: Anexo III ou V, conforme o Fator R.", "fonte": "Solução de Consulta Cosit 222/2019" }
+  ]
+}

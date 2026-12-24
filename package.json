@@ -1,0 +1,14 @@
+{
+  "name": "calculadora-fator-r",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test testes/motor.test.mjs",
+    "telas": "node testes/telas.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}
