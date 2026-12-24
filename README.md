@@ -4,7 +4,7 @@ Programa para Windows que calcula todo mês o Fator R e o DAS de empresas de ser
 
 Atende várias empresas, não precisa instalar e não usa internet. Os dados ficam só no seu computador.
 
-[Baixar para Windows](https://github.com/LucasValeQueiroz/calculadora-fator-r/releases/latest)
+[Baixar para Windows](https://github.com/LucasValeQueiroz/calculadora-fator-r/raw/main/download/Calculadora-Fator-R.zip)
 
 ## O que faz
 
